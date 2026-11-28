@@ -1,0 +1,27 @@
+# Environment of IntrinsicGrid (CUDA 12.8).
+#   conda env create -f environment.yml && conda activate igrid && pip install -e . --no-build-isolation
+name: igrid
+channels:
+  - nvidia/label/cuda-12.8.1
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - cuda-toolkit=12.8
+  - ffmpeg
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.11.0+cu128  # must match cuda-toolkit 12.8
+      - torchvision==0.26.0+cu128  # lpips dependency, must match torch
+      - numpy
+      - scipy
+      - pillow
+      - imageio
+      - opencv-python-headless
+      - matplotlib
+      - tqdm
+      - lpips
+      - viser
+      - pillow-heif
+      - threadpoolctl
+      - ninja

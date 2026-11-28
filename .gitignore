@@ -1,0 +1,8 @@
+__pycache__/
+*.egg-info/
+*.so
+build/
+data/
+outputs/
+weights/
+.DS_Store
