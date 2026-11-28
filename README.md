@@ -17,7 +17,9 @@
 
 Official implementation of **IntrinsicGrid** (journal extension of our ICASSP 2026 paper). IntrinsicGrid decomposes posed multi-view RGB images into density, RGB reflectance, scalar shading, and a view-dependent residual on a sparse voxel grid **without neural networks or pretrained predictors**. It trains in **4–9 minutes** and supports interactive editing across voxels, 3D regions, and materials without retraining.
 
-<!-- Editing videos: upload the mp4 files in the GitHub web editor and paste the generated links here. -->
+
+https://github.com/user-attachments/assets/e1922a60-7ee8-4c49-9e93-66139c872ade
+
 
 ## Install
 
